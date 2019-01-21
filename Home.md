@@ -1,6 +1,3 @@
-This project is (started from) a clone of https://codebender.cc/library/LiquidCrystal595
+This is a clone of (started from) the code for Rowan Simms [arduino-lcd-3pin](https://bitbucket.org/rowansimms/arduino-lcd-3pin) project.
 
-The code is used to interface to LCD boards using a 74HC595 shift register using only 3 Arduino pins.  There used to be articles on [rowansimms.com](http://rowansimms.com/) with hookup and custom shield creation instructions.  The links are currently dead.
-
-* [Code and Breadboarding](http://rowansimms.com/article.php/lcd-hookup-in-seconds)
-* [Make your own Shield](http://rowansimms.com/article.php/lcd-hookup-in-seconds-shield)
+The code is used to interface to (HD44780 style) LCD boards using a 74HC595 shift register using only 3 Arduino pins.  The links in the original project to the wiring and shield creation information are currently dead.
