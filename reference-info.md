@@ -6,3 +6,4 @@ Some reference information for LCD interfacing
   * Another project using a copy of the LiquidCrystal595 library, with additional information to control a 16x2 LCD using an ATtiny85.  Includes schematic image.
 * [library with SPI](http://playground.arduino.cc/Main/LiquidCrystal)
   * More useful information and options
+* arduino.cc [user code library list](https://playground.arduino.cc/Main/LibraryList#LCDs)
